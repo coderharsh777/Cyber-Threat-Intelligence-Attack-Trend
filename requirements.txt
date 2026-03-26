@@ -3,7 +3,7 @@ pandas>=2.0.0
 numpy>=1.24.0
 
 # API and Data Collection
-requests==2.31.0
+requests==2.33.0
 OTXv2==1.5.12
 kaggle==1.5.16
 
