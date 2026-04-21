@@ -18,7 +18,7 @@ statsmodels>=0.14.0
 
 # Data Storage
 sqlalchemy==2.0.23
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # Scheduling and Automation
 schedule==1.2.0
